@@ -1,0 +1,31 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .input {
+    @apply w-full rounded-lg border border-slate-300 dark:border-slate-700
+    bg-white dark:bg-slate-950/60 px-3 py-2
+    text-slate-900 dark:text-slate-200
+    focus:outline-none focus:ring-2 focus:ring-cyan-500;
+  }
+
+  .btn-primary {
+    @apply bg-cyan-500 hover:bg-cyan-400 text-slate-900
+    px-6 py-2 rounded-lg font-semibold transition;
+  }
+
+  .btn-secondary {
+    @apply bg-slate-400 hover:bg-slate-500 text-white
+    px-5 py-2 rounded-lg transition;
+  }
+
+  .btn-warning {
+    @apply bg-indigo-500/20 text-indigo-400 px-3 py-1 rounded-md hover:bg-indigo-500/30;
+  }
+
+  .btn-danger {
+    @apply bg-rose-500/20 text-rose-400 px-3 py-1 rounded-md hover:bg-rose-500/30;
+  }
+}
